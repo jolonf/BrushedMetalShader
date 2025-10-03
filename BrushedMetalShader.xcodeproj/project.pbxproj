@@ -6,8 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		335FBF932E90997B00D42E49 /* BrushedMetal.png in Resources */ = {isa = PBXBuildFile; fileRef = 335FBF922E90997B00D42E49 /* BrushedMetal.png */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		335FBF7D2E9096A900D42E49 /* BrushedMetalShader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrushedMetalShader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		335FBF8D2E90987C00D42E49 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		335FBF922E90997B00D42E49 /* BrushedMetal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BrushedMetal.png; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +40,8 @@
 			children = (
 				335FBF7F2E9096A900D42E49 /* BrushedMetalShader */,
 				335FBF7E2E9096A900D42E49 /* Products */,
+				335FBF8D2E90987C00D42E49 /* README.md */,
+				335FBF922E90997B00D42E49 /* BrushedMetal.png */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +117,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				335FBF932E90997B00D42E49 /* BrushedMetal.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
